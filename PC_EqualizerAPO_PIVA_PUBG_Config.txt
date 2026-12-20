@@ -1,0 +1,17 @@
+# ملف إعداد Equalizer APO الجاهز لوصلة PIVA DS7 Pro مع لعبة PUBG Mobile
+# انسخ هذه الأسطر داخل ملف C:\Program Files\EqualizerAPO\config\config.txt بعد تفعيل Configurator على مخرج USB Audio
+
+# 1. خفض قوة إشارة الكمبيوتر لتطابق مدخل مايك التابلت ومنع كتم ببجي التلقائي (Clipping)
+Preamp: -9 dB
+
+# 2. قص الترددات المنخفضة تحت 110Hz (إزالة صوت الـ Bass المكتوم الذي يشوه ضغط محادثة ببجي)
+Filter: ON HP Fc 110 Hz
+
+# 3. قص خفيف للترددات الصندوقية المكتومة (Mud Removal)
+Filter: ON PK Fc 320 Hz Gain -2.5 dB Q 1.4
+
+# 4. إبراز ترددات وضوح مخارج الحروف والكلام وسط أصوات الاشتباكات
+Filter: ON PK Fc 3200 Hz Gain 3.0 dB Q 1.0
+
+# 5. تهدئة الصفير الحاد لحرف السين (De-harsh)
+Filter: ON HS Fc 8500 Hz Gain -2.0 dB
